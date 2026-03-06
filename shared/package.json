@@ -1,0 +1,11 @@
+{
+  "name": "@local/shared",
+  "version": "1.0.0",
+  "type": "module",
+  "exports": {
+    ".": "./tool-schemas.ts"
+  },
+  "dependencies": {
+    "zod": "^4.0.0"
+  }
+}
